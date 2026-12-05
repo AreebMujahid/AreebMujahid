@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=Building+Scalable+Full+Stack+Applications;Exploring+AI+%26+Automation;CS+Student+%40+IoBM+Karachi)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Automation;CS+Student+%40+IoBM+Karachi)](https://git.io/typing-svg)
 
 <br/>
 
